@@ -6,8 +6,8 @@ An AI-powered NLP system that analyzes financial news articles to predict tradin
 
 ## Authors
 
-**Ashraf Mahdi**  
-**Syed Wasia Ali Shah**
+**Ashraf Mahdi - F8FOX0**  
+**Syed Wasia Ali Shah - V4PS4K**
 
 ---
 
